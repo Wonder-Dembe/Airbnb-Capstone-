@@ -2,7 +2,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "https://YOUR-RENDER-URL.onrender.com/api",
+  baseURL: "https://airbnb-capstone-0wjr.onrender.com/api",
 });
 
 // Automatically attach the customer's JWT token
